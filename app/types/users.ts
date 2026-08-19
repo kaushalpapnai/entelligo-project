@@ -1,9 +1,17 @@
+interface Address {
+  address: string;
+  city: string;
+  state: string;
+  stateCode: string;
+  postalCode: string;
+}
+
 export interface user {
     id:number,
     firstName: string,
     lastName: string,
     age: number,
-    address: object,
+    address: Address,
     email:string,
     height:number,
     image:string,
