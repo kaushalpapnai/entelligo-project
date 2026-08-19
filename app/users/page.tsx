@@ -1,16 +1,6 @@
-import { getUser } from "@/lib/api/users";
-import UserCard from "@/components/UserCard";
-import type { user } from "@/app/types/users";
+import { redirect } from "next/navigation";
 
-const page = async () => {
-  const { users } = await getUser();
-  console.log(users)
+export default function UsersPage() {
+  redirect("/");
+}
 
-  return (
-    <div>
-      <UserCard users={users} />
-    </div>
-  );
-};
-
-export default page;
